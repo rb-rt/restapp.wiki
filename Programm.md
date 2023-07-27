@@ -1,6 +1,9 @@
-# Übersicht Programm
+## Übersicht Programm
 
-![](images/programm.jpg) 
+![](images/programm.jpg)
+ 
+1. Über die Kanalnummer wird das EPG des Kanals angezeigt. 
+2. Ein Klick auf den Programmtitel zeigt die ausführliche Beschreibung an. 
 
 Über die Programmübersicht (EPG) lassen sich die üblichen Funktionen eines VDR abrufen: **Was läuft jetzt?, Was läuft als nächstes?**. Über **Uhrzeit** kann auch ein beliebiger Zeitpunkt gewählt werden, ab dem das EPG angezeigt werden soll. Wird die Uhrzeit abgespeichert erscheint eine zusätzliche Drowdownliste mit allen individuell angelegten Uhrzeiten (**Um...**). Die Liste läßt sich in den Einstellungen bearbeiten.
 
