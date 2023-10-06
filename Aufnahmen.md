@@ -17,17 +17,18 @@ Für beide Ansichten gelten die gleichen Smbole und Farben für die einzelnen Au
 
 ### Baumansicht
 Die Baumansicht zeigt die Aufnahmen so wie der VDR in einer Baumstruktur mit Ordnern und Videodateien. 
+
 ![](images/aufnahmen-baum.jpg)
 
 1. Zeigt den Verzeichnisbaum an, in dem man sich gerade befindet. Ab dem ersten Unterverzeichnis  erscheint im Kopfbereich ein Icon (Pfeil nach oben), um wieder eine Ebene höher zu gelangen. Das Icon verschwindet beim Erreichen der höchsten Ebene (Wurzelverzeichnis).
 2. Durch das drücken auf einen Verzeichnisnamen gelangt man eine Ebene tiefer in das Verzeichnis hinein.
 3. Ein Tippen auf den Dateinamen öffnet die Detailansicht der Aufnahme.
 
-Die Sortierung in der baumansicht wirkt sich nur auf die Videodateien aus. Die Verzeichnisse werden immer alphabetisch und aufsteigend sortiert.
+Die Sortierung in der Baumansicht wirkt sich nur auf die Videodateien aus. Die Verzeichnisse werden immer alphabetisch und aufsteigend sortiert.
 
 
 ### Listenansicht
-Die Listenansicht zeigt alle Videodateien in einer einzigen Liste an. 
+Die Listenansicht zeigt alle Videodateien in einer einzigen Liste an. Sie ist besonders geeignet, um die neuesten Aufnahmen an erster Stelle zu zeigen.
 
 ![](images/aufnahmen-liste.jpg)
 
@@ -35,18 +36,20 @@ Die Listenansicht zeigt alle Videodateien in einer einzigen Liste an.
 2. Ein Tippen auf den Dateinamen öffnet die Detailansicht der Aufnahme.
 
 #### Kopfzeile
-Insbesondere bei automatisierten Aufnahmen über Suchtimer werden oft nicht ordentliche Dateinamen angelegt, wie im Bild am zweiten Eintrag zu sehen ist. Hier steht dann meist nur das Aufnahmedatum. Das Icon mit dem Ordnersymbol blendet eine zusätzliche Zeile ein, die das übergeordnete Verzeichnis anzeigt. Also im Prinzip vom Dateinamen der vorletzte Eintrag. So lassen sich solche Aufnahmen schneller besser einordnen. In der Baumansicht fehlt diese Icon verständlicherweise.
+Insbesondere bei automatisierten Aufnahmen über Suchtimer werden oft nicht ordentliche Dateinamen angelegt, wie im Bild am zweiten Eintrag zu sehen ist. Hier steht dann meist nur das Aufnahmedatum. Das Icon mit dem Ordnersymbol blendet eine zusätzliche Zeile ein, die das übergeordnete Verzeichnis anzeigt. Also im Prinzip vom Dateinamen der vorletzte Eintrag. So lassen sich solche Aufnahmen schneller besser einordnen. In der Baumansicht fehlt dieses Icon verständlicherweise.
 
 #### Fußzeile
 Die Liste kann nach Aufnahmedatum oder alphabetisch nach dem Titel sortiert werden, auch in umgekehrter Reihenfolge und mit Berücksichtigung der Schreibweise. 
 Daneben existiert im Fußbereich noch eine zweite Seite mit einem Textfilter. 
+
 ![](images/aufnahmen_footer2.jpg)
 
 Er sucht entweder im Titel als auch im Untertitel (*Suche in Titel*) oder im gesamten Dateipfad (*Suche in Pfad*). Für die Berücksichtigung der Schreibweise (groß/klein) aktiviert man das Kästchen **aa**. 
 
 
 ## Sonderseite *Liste*
-Wählt man eine oder mehrere Aufnahmen über das Kontrolkästchen aus, wird im Fußbereich **Liste** anklickbar. Darüber lassen sich mehrere Aufnahem auf einmal löschen.
+Wählt man eine oder mehrere Aufnahmen über das Kontrolkästchen aus, wird im Fußbereich **Liste** anklickbar. Darüber lassen sich mehrere Aufnahmen in einem Rutsch löschen.
+
 ![](images/aufnahmen-delete.jpg)
 
 Entfernt man das Häkchen, wird auch die dazugehörige Aufnahme aus der Liste entfernt. Nur die sichtbaren Dateien werden letztendlich gelöscht.
