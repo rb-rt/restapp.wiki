@@ -7,7 +7,7 @@ Für beide Ansichten gelten die gleichen Smbole und Farben für die einzelnen Au
 | ![](images/videofile-new.png) | Jede Aufnahme wird mit diesem Icon gekennzeichnet. Verzeichnisse in der Baumansicht sind ohne Icon.|
 | ![](images/videofile-cut.png) | Die Schere zeigt eine geschnittene Aufnahme an. Im Dateinamen durch ein %-Zeichen gekennzeichnet. |
 
- 
+ Die beiden Icons können unterschiedlich eingefärbt sein:
 | Farbe | Bedeutung |
 | --- | :-- |
 | ![](images/weiss.png) | Die Aufnahme wurde schon einmal abgespielt. |
