@@ -16,6 +16,6 @@ Suchtimer werden vom Plugin EPGSearch bereitgestellt. Sie durchsuchen das EPG un
 |![](images/icon_trash.png)|Suchtimer löschen|
 
 
-In der Fußzeile läßt sich die Liste alphabetisch sortieren. Das Kästchen (**AaBb**) berücksichtigt die bei der Suche die Groß-/Kleinschreibung.
+In der Fußzeile läßt sich die Liste alphabetisch sortieren. Das Kästchen (**AaBb**) berücksichtigt bei der Suche die Groß-/Kleinschreibung.
 
 **Suchen:** Nur aktiv, wenn in der Liste mindestens ein Kästchen angekreuzt wurde. Damit kann die Suche auf mehrere Suchtimer gleichzeitig angewendet werden.
