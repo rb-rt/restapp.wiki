@@ -1,4 +1,4 @@
-Bei den Aufnahmen gibt es zwei Ansichten mit unterschiedlichen Sortier- und Filterfunktionen. In den Einstellungen kann voreingestellt werden, welche Ansicht standardmäßig aktiv sein soll.
+Bei den Aufnahmen gibt es zwei Ansichten, mit unterschiedlichen Sortier- und Filterfunktionen. In den Einstellungen kann voreingestellt werden, welche Ansicht standardmäßig aktiv sein soll.
 ## Gemeinsamkeiten
 Für beide Ansichten gelten die gleichen Smbole und Farben für die einzelnen Aufnahmen.
 
@@ -14,6 +14,8 @@ Für beide Ansichten gelten die gleichen Smbole und Farben für die einzelnen Au
 | ![](images/accent.png) | Die Aufnahme wurde vom VDR als neu eingestuft. |
 | ![](images/instant.png) | Es handelt sich um eine Sofortaufnahme. Im Dateinamen durch ein @-Zeichen erkennbar. |
 | ![](images/error.png) | Die Aufnahme enthält mindestens einen Fehler. Nur sichtbar, wenn in der Kopfzeile *Fehler anzeigen* angekreuzt wurde. Die Anzahl der Fehler zeigt die Detailansicht.
+
+**UPDR:** Setzt den Befehl zum neu Einlesen des Aufnahmeverezeichnisses ab.
 
 ### Baumansicht
 Die Baumansicht zeigt die Aufnahmen so wie der VDR in einer Baumstruktur mit Ordnern und Videodateien. 

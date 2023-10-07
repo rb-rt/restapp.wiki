@@ -1,6 +1,6 @@
 ## Timer
 
-Die Timerliste unterscheidet sich in einem Punkt von den anderen Programmbereichen. Sie wird lediglich beim Programmstart einmal abgerufen. Vom VDR gelöschte Timer sind weiterhin in der Liste sichtbar und werden nicht automatisch gelöscht. Über den Button **Aktualisieren** im Fußbereich holt man sich die aktuelle Timerliste. Bitte auch die Warnung am Ende des Artikels beachten.
+Die Timerliste unterscheidet sich in einem wichtigen Punkt von den anderen Programmbereichen: Sie wird lediglich beim Programmstart einmal abgerufen. Vom VDR gelöschte Timer sind weiterhin in der Liste abgedimmt sichtbar und werden nicht automatisch gelöscht. Über den Button **Aktualisieren** im Fußbereich holt man sich die aktuelle Timerliste. Bitte auch die Warnung am Ende des Artikels beachten.
 
 ![](images/timer.jpg)
 
@@ -22,8 +22,11 @@ Die Timerliste unterscheidet sich in einem Punkt von den anderen Programmbereich
 |![](images/icon_edit.png)|Timer bearbeiten|
 |![](images/icon_trash.png)|Timer löschen|
 
-**Hinweis**: Die Timericons schalten den jeweiligen Status sofort um. So wird ein aktiver Timer deaktiviert und umgekehrt.
+**Hinweis**: Die Timericons schalten den jeweiligen Status sofort um. So wird ein aktiver Timer sofort deaktiviert und umgekehrt.
 
-**Was bedeutet ein gelber Timer?** Die App vergleicht die Anfangszeit vom Timer mit der Anfangszeit vom EPG unter der Berücksichtigung der Vorlaufzeit vom Timer. Stimmen die Zeiten nicht überein, wird die Schrift in Gelb dargestellt. Bei Programmänderung seitens der Sender kommt dieser Fall durchaus häufiger vor. Über die ausführliche Beschreibung (2) kann die neue Programmzeit ermittelt und der Timer ggf. korrigiert werden. Farbe und Vorlaufzeit lassen sich in den Einstellungen ändern oder ganz abschalten.
+![](images/icon_warning.png)  
+**Was bedeutet das gelbe Dreieck?**
 
-**+++Warnung+++**: Die App verläßt sich auf die vom VDR intern erstellten id-Nummern. Wird der VDR neu gestartet, erstellt er die id-Nummern neu. In diesem Fall sollte die App beendet und ebenfalls neu gestartet werden. Stimmen VDR-id und App-id nicht überein wird im ungünstigsten Fall der falsche Timer bearbeitet oder gelöscht.
+Die App vergleicht die Anfangszeit vom Timer mit der Anfangszeit vom EPG unter der Berücksichtigung der Vorlaufzeit vom Timer. Stimmen die Zeiten nicht überein, erscheint ein gelbes Warndreieck. Bei Programmänderung seitens der Sender kommt dieser Fall durchaus häufiger vor. Über die ausführliche Beschreibung (2) kann die neue Programmzeit ermittelt und der Timer ggf. korrigiert werden. Diese Prüfung läßt sich in den Einstellungen ändern.
+
+**+++Warnung+++**: Die App verläßt sich auf die vom VDR intern erstellten id-Nummern. Wird der VDR neu gestartet, erstellt er die id-Nummern neu. In diesem Fall sollten die Timer über **Aktualisieren** neu eingelesen werden. Stimmen VDR-id und App-id nicht überein wird im ungünstigsten Fall der falsche Timer bearbeitet oder gelöscht. 
