@@ -1,5 +1,3 @@
-## Timer
-
 Die Timerliste unterscheidet sich in einem wichtigen Punkt von den anderen Programmbereichen: Sie wird lediglich beim Programmstart einmal abgerufen. Vom VDR gelöschte Timer sind weiterhin in der Liste abgedimmt sichtbar und werden nicht automatisch gelöscht. Über den Button **Aktualisieren** im Fußbereich holt man sich die aktuelle Timerliste. Bitte auch die Warnung am Ende des Artikels beachten.
 
 ![](images/timer.jpg)
