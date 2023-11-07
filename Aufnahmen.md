@@ -23,9 +23,9 @@ Für beide Ansichten gelten die gleichen Smbole und Farben für die einzelnen Au
 |![](images/icon_play.png)| Öffnet ein Popup-Menü zum Abspielen deer Aufname. Entweder direkt auf dem VDR oder lokal auf dem Gerät (streamdev-Plugin notwendig).|
 |![](images/icon_trash.png)| Löscht die Aufnahme.| 
 #### Die Checkbox:
-Zum Löschen mehrere Aufnahmen in einem Rutsch. s. [Sonderseite Liste unten](#Sonderseite)
+Zum Löschen mehrere Aufnahmen in einem Rutsch. (s. Sonderseite *Liste* unten)
 
-### Baumansicht
+## Baumansicht
 Die Baumansicht zeigt die Aufnahmen so wie der VDR in einer Baumstruktur mit Ordnern und Videodateien. 
 
 ![](images/aufnahmen-baum.jpg)
@@ -37,7 +37,7 @@ Die Baumansicht zeigt die Aufnahmen so wie der VDR in einer Baumstruktur mit Ord
 Die Sortierung in der Baumansicht wirkt sich nur auf die Videodateien aus. Die Verzeichnisse werden immer alphabetisch und aufsteigend sortiert.
 
 
-### Listenansicht
+## Listenansicht
 Die Listenansicht zeigt alle Videodateien in einer einzigen Liste an. Sie ist besonders geeignet, um die neuesten Aufnahmen an erster Stelle zu zeigen.
 
 ![](images/aufnahmen-liste.jpg)
