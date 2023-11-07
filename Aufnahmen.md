@@ -15,7 +15,7 @@ Für beide Ansichten gelten die gleichen Smbole und Farben für die einzelnen Au
 | ![](images/instant.png) | Es handelt sich um eine Sofortaufnahme. Im Dateinamen durch ein @-Zeichen erkennbar. |
 | ![](images/error.png) | Die Aufnahme enthält mindestens einen Fehler. Nur sichtbar, wenn in der Kopfzeile *Fehler anzeigen* angekreuzt wurde. Die Anzahl der Fehler zeigt die Detailansicht.
 
-**UPDR:** Setzt den Befehl zum neu Einlesen des Aufnahmeverezeichnisses ab.
+**UPDR:** Setzt den Befehl zum neu Einlesen des Aufnahmeverzeichnisses ab.
 
 |Icon|Beschreibung|
 | --- | :-- |
@@ -23,7 +23,7 @@ Für beide Ansichten gelten die gleichen Smbole und Farben für die einzelnen Au
 |![](images/icon_play.png)| Öffnet ein Popup-Menü zum Abspielen deer Aufname. Entweder direkt auf dem VDR oder lokal auf dem Gerät (streamdev-Plugin notwendig).|
 |![](images/icon_trash.png)| Löscht die Aufnahme.| 
 #### Die Checkbox:
-Zum Löschen mehrere Aufnahmen in einem Rutsch. s. [Sonderseite Liste unten](##Sonderseite)
+Zum Löschen mehrere Aufnahmen in einem Rutsch. s. [Sonderseite Liste unten](#Sonderseite)
 
 ### Baumansicht
 Die Baumansicht zeigt die Aufnahmen so wie der VDR in einer Baumstruktur mit Ordnern und Videodateien. 
