@@ -17,6 +17,14 @@ Für beide Ansichten gelten die gleichen Smbole und Farben für die einzelnen Au
 
 **UPDR:** Setzt den Befehl zum neu Einlesen des Aufnahmeverezeichnisses ab.
 
+|Icon|Beschreibung|
+| --- | :-- |
+|![](images/icon_updown.png)| Zum Verschieben der Aufnahme in ein anderes Verzeichnis. Kann auch zum Umbenennen benutzt werden.|
+|![](images/icon_play.png)| Öffnet ein Popup-Menü zum Abspielen deer Aufname. Entweder direkt auf dem VDR oder lokal auf dem Gerät (streamdev-Plugin notwendig).|
+|![](images/icon_trash.png)| Löscht die Aufnahme.| 
+#### Die Checkbox:
+Zum Löschen mehrere Aufnahmen in einem Rutsch. s. [Sonderseite Liste unten](##Sonderseite)
+
 ### Baumansicht
 Die Baumansicht zeigt die Aufnahmen so wie der VDR in einer Baumstruktur mit Ordnern und Videodateien. 
 
