@@ -1,7 +1,7 @@
-Programm
-Timer
-Suchtimer
-Aufnahmen
-Fernbedienung
-Kanäle
-Einstellungen
+* Programm
+* Timer
+* Suchtimer
+* Aufnahmen
+* Fernbedienung
+* Kanäle
+* Einstellungen
