@@ -3,6 +3,9 @@ Suchtimer werden vom Plugin EPGSearch bereitgestellt. Sie durchsuchen das EPG un
 
 ![](images/searchtimer.jpg)
 
+### Nur Favoriten:
+Zeigt nur die Suchtimer an, bei denen das Häkchen **In Favoritenmenü verwenden** gesetzt ist. Dabei ändert sich in der Fußzeile auch die Suche. Es werden nur dazu passende EPG-Einträge angezeigt. Die gleiche Funktion verbirgt sich auch im Seitenmenü hinter **Favoritensuche**.
+
 **Hinweis:** Die Häkchenicons schalten den jeweiligen Status sofort um (aktiv/inaktiv).
 
 | Icon | Beschreibung |

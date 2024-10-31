@@ -1,5 +1,5 @@
-Die Kanalliste wird nur beim Start der App geladen. Sie bleibt somit unverändert während der gesamten Laufzeit.
-Neben diversen Filtermöglichkeiten können die Kanäle auch verschoben oder editiert werden. 
+Die Kanalliste wird beim Start der App geladen. Sie bleibt solange unverändert, bis zu einem Neustart oder einer manuellen Aktualisierung.
+Neben diversen Filtermöglichkeiten können die Kanäle verschoben, editiert oder gelöscht werden. 
 
 ![](images/channels.jpg)
 

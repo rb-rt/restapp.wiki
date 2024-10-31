@@ -16,7 +16,7 @@
 |![](images/icon_timer_active.png) | Aktiver Timer |
 |![](images/icon_timer_recording.png)| Timer mit laufender Aufnahme |
 |![](images/icon_search.png) | Sucht nach Wiederholungen im EPG. Dabei wird der Titel übernommen und der Kanal voreingestellt. Im Dialog läßt sich die Suche noch verfeinern mit allen Parametern, die der VDR bzw. das Plugin *epgsearch* zur Verfügung stellt. Jede Suche wird abgespeichert und läßt sich über den Button ***Suchen*** wieder aufrufen. Ist man mit dem Ergebnis zufrieden, kann ein (inaktiver) Suchtimer angelegt werden. Siehe auch die Seite  [Suchergebnisse](Suchergebnisse). |
-| ![](.images/switch.png) | Öffnet ein Kontextmenü zum abspielen des aktuellen Kanals. s. weiter unten
+| ![](images/icon_play.png) | Öffnet ein Kontextmenü zum abspielen des aktuellen Kanals. s. weiter unten
 
 ### Fußzeile
 Die Fußzeile besitzt zwei Ansichten. 
