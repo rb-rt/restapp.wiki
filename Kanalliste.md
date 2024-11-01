@@ -14,7 +14,7 @@ Neben diversen Filtermöglichkeiten können die Kanäle verschoben, editiert ode
 
 ## Fußzeilen
 
-Die Fußzeile gliedert sich in drei Bereiche, die über einen horizontalen  Wischer erreichbar sind. Seite 2 und 3 sind ausschließlich zur Suche, Filterung oder Auswahl vorgesehen.
+Die Fußzeile gliedert sich in drei Bereiche, die über einen horizontalen  Wischer erreichbar sind. Die Seiten 2 und 3 sind ausschließlich zur Suche, Filterung oder Auswahl vorgesehen.
 
 ### Seite 2
 
