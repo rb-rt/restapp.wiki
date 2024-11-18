@@ -1,5 +1,11 @@
 Bei den Aufnahmen gibt es zwei Ansichten, mit unterschiedlichen Sortier- und Filterfunktionen. In den Einstellungen kann voreingestellt werden, welche Ansicht standardmäßig aktiv sein soll.
+
 ## Gemeinsamkeiten
+
+Vom VDR wird für eine Aufnahme u.a. nur der Dateiname inklusive Pfad geliefert. Beispielsweise *Serien\~Columbo\~Wein ist dicker als Blut*. Der letzte Teil wird hier als Titel interpretiert und so auch in den Listen angezeigt, die anderen Teile als Hierarchie für die Baumansicht verwendet.
+
+Speziell genutzte Zeichen vom VDR wie das "@" oder "%" werden im Titel zwar angezeigt, aber bei der Sortierung nicht berücksichtigt.
+
 
 **UPDR:** Setzt den Befehl zum neu Einlesen des Aufnahmeverzeichnisses ab.
 
@@ -39,7 +45,7 @@ Die Sortierung in der Baumansicht wirkt sich nur auf die Videodateien aus. Die V
 
 
 ## Listenansicht
-Die Listenansicht zeigt alle Videodateien in einer einzigen Liste an. Sie ist besonders geeignet, um die neuesten Aufnahmen an erster Stelle zu zeigen.
+Die Listenansicht zeigt alle Videodateien in einer einzigen Liste an. Sie ist besonders geeignet, um die neuesten Aufnahmen an erster Stelle zu zeigen oder nach Aufnahmen zu suchen.
 
 ![](images/aufnahmen-liste.jpg)
 
@@ -53,7 +59,9 @@ Daneben existiert im Fußbereich noch eine zweite Seite mit einem Textfilter.
 
 ![](images/aufnahmen_footer2.jpg)
 
-Er sucht entweder im Titel als auch im Untertitel (*Suche in Titel*) oder im gesamten Dateipfad (*Suche in Pfad*). Für die Berücksichtigung der Schreibweise (groß/klein) aktiviert man das Kästchen **aa**. 
+Für die Berücksichtigung der Schreibweise (groß/klein) aktiviert man das Kästchen **aa**. 
+
+**Suche in Titel/Pfad:** Die Rückgabe vom VDR enthält den kompletten Pfad einer Aufnahme. **Suche in Titel** durchsucht nur den letzten Eintrag im Dateinamen, während bei **Suche in Pfad** sich die Suche über den kompletten Dateinamen erstreckt.
 
 
 ## Sonderseite *Liste*

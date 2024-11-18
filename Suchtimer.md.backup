@@ -4,7 +4,7 @@ Suchtimer werden vom Plugin EPGSearch bereitgestellt. Sie durchsuchen das EPG un
 ![](images/searchtimer.jpg)
 
 ### Nur Favoriten:
-Zeigt nur die Suchtimer an, bei denen das Häkchen **In Favoritenmenü verwenden** gesetzt ist. Dabei ändert sich in der Fußzeile auch die Suche. Es werden nur dazu passende EPG-Einträge angezeigt. Die gleiche Funktion verbirgt sich auch im Seitenmenü hinter **Favoritensuche**.
+Zeigt nur die Suchtimer an, bei denen das Häkchen **In Favoritenmenü verwenden** gesetzt ist. Dabei ändert sich in der Fußzeile auch die Suche. Es werden nur dazu passende EPG-Einträge angezeigt. Die voreingestellte Zeit von 24 Stunden lässt sich in den Einstellungen ändern. Die gleiche Funktion verbirgt sich auch im Seitenmenü hinter **Favoritensuche**. 
 
 **Hinweis:** Die Häkchenicons schalten den jeweiligen Status sofort um (aktiv/inaktiv).
 
@@ -15,7 +15,7 @@ Zeigt nur die Suchtimer an, bei denen das Häkchen **In Favoritenmenü verwenden
 |![](images/icon_searchtimer_passiv.png)| Aktiver Suchtimer mit der Aktion **Inaktive Aufnahme**.
 ![](images/icon_searchtimer_action.png)|Aktiver Suchtimer mit einer der folgenden Aktion: per OSD ankündigen, nur umschalten, ankündigen und umschalten, per Mail ankündigen.|
 |![](images/icon_edit.png)|Suchtimer bearbeiten|
-|![](images/icon_search.png)|Sucht im EPG mit den ausgewählten Suchtimern und zeigt alle Treffer an. Eine Beschreibung zu den Ergebnissen sind in Suchergebnisse zu finden.|
+|![](images/icon_search.png)|Sucht im EPG mit den ausgewählten Suchtimern und zeigt alle Treffer an. Eine Beschreibung zu den Ergebnissen sind in [Suchergebnisse](Suchergebnisse) zu finden.|
 |![](images/icon_trash.png)|Suchtimer löschen|
 
 
