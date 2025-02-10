@@ -7,4 +7,4 @@ Voraussetzung für die App sind:
 
 Alle Programmteile holen sich nach jedem Aufruf die Daten erneut vom VDR. Öffnet man z.B. die Suchtimerseite nochmal, werden erneut alle Suchtimer vom VDR geholt. Eine Zwischenspeicherung findet nicht statt. Eine Ausnahme bilden die Timer. Da sie in mehreren Bereichen vorkommen (Programm, Timer, Suche) wurde darauf verzichtet, sie jedesmal abzurufen. Sie können allerdings über die [Timerliste](Timer) aktualisiert werden.
 
-Die folgenden Seiten in diesem Wiki sind nur dazu gedacht, einige Besonderheiten zu beschreiben und die antippbaren Felder zu kennzeichnen. Die Bedienung und vorkommende Felder wurden so nah wie möglich an das OSD vom VDR angelehnt, so daß eine detaillierte Beschreibung nicht notwendig erscheint.
+Die folgenden Seiten in diesem Wiki sind nur dazu gedacht, einige Besonderheiten zu beschreiben und die antippbaren Felder zu kennzeichnen. Die Bedienung und vorkommende Felder wurden so nah wie möglich an das OSD vom VDR angelehnt.

@@ -1,5 +1,5 @@
 
-Suchtimer werden vom Plugin EPGSearch bereitgestellt. Sie durchsuchen das EPG und setzen automatisch einen Timer, wenn die Suchkriterien zutreffen. Eine genaue Beschreibung findet man bei der Dokumentation. Suchtimer werden in der Timerliste mit einem anderen Icon gekennzeichnet.
+Suchtimer werden vom Plugin *epgsearch* bereitgestellt. Sie durchsuchen das EPG und setzen automatisch einen Timer, wenn die Suchkriterien zutreffen. Eine genaue Beschreibung findet man bei der Dokumentation. Suchtimer werden in der Timerliste mit einem anderen Icon gekennzeichnet.
 
 ![](images/searchtimer.jpg)
 
@@ -19,6 +19,6 @@ Zeigt nur die Suchtimer an, bei denen das Häkchen **In Favoritenmenü verwenden
 |![](images/icon_trash.png)|Suchtimer löschen|
 
 
-In der Fußzeile läßt sich die Liste alphabetisch sortieren. Das Kästchen (**AaBb**) berücksichtigt bei der Sortierung die Groß-/Kleinschreibung. Einträge, die mit einem kleinen Buchstaben beginnen werden am Ende einsortiert.
+In der Fußzeile läßt sich die Liste alphabetisch sortieren. Das Kästchen (**AaBb**) berücksichtigt bei der Sortierung die Groß-/Kleinschreibung. Einträge, die mit einem kleinen Buchstaben beginnen werden dann am Ende einsortiert.
 
 **Suchen:** Nur aktiv, wenn in der Liste mindestens ein Kästchen angekreuzt wurde. Damit kann die Suche auf mehrere Suchtimer gleichzeitig angewendet werden.

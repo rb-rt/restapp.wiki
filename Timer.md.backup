@@ -22,13 +22,13 @@ Der VDR liefert lediglich den vollen Dateinamen für die Aufnahme. Einen passend
 |![](images/icon_edit.png)|Timer bearbeiten|
 |![](images/icon_trash.png)|Timer löschen|
 
-**Hinweis**: Die Timericons schalten den jeweiligen Status sofort um. So wird ein aktiver Timer sofort deaktiviert und umgekehrt.
+**Hinweis**: Die ersten vier Timericons schalten den jeweiligen Status sofort um. So wird ein aktiver Timer sofort deaktiviert und umgekehrt.
 
 ![](images/icon_warning.png)  
 **Was bedeutet das gelbe Dreieck?**
 
 Diese Prüfung lässt sich in den Einstellungen ändern und ist standardmäßig ausgeschaltet.
 
-Die App vergleicht die Anfangszeit vom Timer mit der Anfangszeit vom EPG unter der Berücksichtigung der Vorlaufzeit vom Timer. Stimmen die Zeiten nicht überein, erscheint ein gelbes Warndreieck. Bei Programmänderung seitens der Sender kommt dieser Fall durchaus häufiger vor. Über die ausführliche Beschreibung (2) kann die neue Programmzeit ermittelt und der Timer ggf. korrigiert werden. 
+Die App vergleicht die Anfangszeit vom Timer mit der Anfangszeit vom EPG unter der Berücksichtigung der Vorlaufzeit vom Timer. Stimmen die Zeiten nicht überein, erscheint ein gelbes Warndreieck. Bei Programmänderung seitens der Sender kommt dieser Fall durchaus häufiger vor. Ein Tippen auf das Dreicek öffnet einen Dialog, über den auch die Zeit korrigiert werden kann. 
 
 **+++Warnung+++**: Die App verläßt sich auf die vom VDR intern erstellten id-Nummern. Wird der VDR neu gestartet, erstellt er die id-Nummern neu. In diesem Fall sollten die Timer über **Aktualisieren** neu eingelesen werden. Stimmen VDR-id und App-id nicht überein wird im ungünstigsten Fall der falsche Timer bearbeitet oder gelöscht. 

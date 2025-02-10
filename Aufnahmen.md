@@ -30,7 +30,8 @@ Für beide Ansichten gelten die gleichen Smbole und Farben für die einzelnen Au
 |![](images/icon_updown.png)| Zum Verschieben der Aufnahme in ein anderes Verzeichnis. Kann auch zum Umbenennen benutzt werden.|
 |![](images/icon_play.png)| Öffnet ein Popup-Menü zum Abspielen deer Aufname. Entweder direkt auf dem VDR oder lokal auf dem Gerät (streamdev-Plugin notwendig).|
 |![](images/icon_trash.png)| Löscht die Aufnahme.| 
-#### Die Checkbox:
+
+### Die Checkbox:
 Zum Löschen mehrere Aufnahmen in einem Rutsch. (s. Sonderseite *Liste* unten)
 
 ## Baumansicht
@@ -65,7 +66,7 @@ Auf der zweiten Seite kann die Suche mit einem Textfilter eingeschränkt werden.
 
 Für die Berücksichtigung der Schreibweise (groß/klein) aktiviert man das Kästchen **aa**. 
 
-**Suche in Titel/Pfad:** Die Rückgabe vom VDR enthält nur den kompletten Pfad einer Aufnahme. **Suche in Titel** durchsucht nur den letzten Eintrag im Dateinamen, während bei **Suche in Pfad** sich die Suche über den kompletten Dateinamen erstreckt.
+**Suche in Titel/Pfad:** Die Rückgabe vom VDR enthält nur den kompletten Pfad einer Aufnahme. **Suche in Titel** durchsucht nur den letzten Eintrag im Dateinamen, während bei **Suche in Pfad** sich die Suche über den kompletten Dateinamen erstreckt. Lautet der Pfad z.B. *Serien\~Columbo\~Wein ist dicker als Blut* und sucht man nach "Columbo" werden nur Einträge bei **Suche in Pfad** gefunden. 
 
 Über die dritte Seite lassen sich die angezeigten Aufnahmen auf einmal markieren, anstatt sie einzeln anzutippen.
 
