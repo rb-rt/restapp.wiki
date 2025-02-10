@@ -6,7 +6,6 @@ Vom VDR wird für eine Aufnahme u.a. nur der Dateiname inklusive Pfad geliefert.
 
 Speziell genutzte Zeichen vom VDR wie das "@" oder "%" werden im Titel zwar angezeigt, aber bei der Sortierung nicht berücksichtigt.
 
-
 **UPDR:** Setzt den Befehl zum neu Einlesen des Aufnahmeverzeichnisses ab.
 
 Für beide Ansichten gelten die gleichen Smbole und Farben für die einzelnen Aufnahmen.
@@ -24,6 +23,8 @@ Für beide Ansichten gelten die gleichen Smbole und Farben für die einzelnen Au
 | ![](images/instant.png) | Es handelt sich um eine Sofortaufnahme. Im Dateinamen durch ein @-Zeichen erkennbar. |
 | ![](images/error.png) | Die Aufnahme enthält mindestens einen Fehler. Nur sichtbar, wenn in der Kopfzeile *Fehler anzeigen* angekreuzt wurde. Die Anzahl der Fehler zeigt die Detailansicht.
 
+<br>
+
 |Icon|Beschreibung|
 | --- | :-- |
 |![](images/icon_updown.png)| Zum Verschieben der Aufnahme in ein anderes Verzeichnis. Kann auch zum Umbenennen benutzt werden.|
@@ -38,7 +39,7 @@ Die Baumansicht zeigt die Aufnahmen so wie der VDR in einer Baumstruktur mit Ord
 ![](images/aufnahmen-baum.jpg)
 
 1. Zeigt den Verzeichnisbaum an, in dem man sich gerade befindet. Ab dem ersten Unterverzeichnis  erscheint im Kopfbereich ein Icon (Pfeil nach oben), um wieder eine Ebene höher zu gelangen. Das Icon verschwindet beim Erreichen der höchsten Ebene (Wurzelverzeichnis).
-2. Durch das drücken auf einen Verzeichnisnamen gelangt man eine Ebene tiefer in das Verzeichnis hinein.
+2. Durch das Drücken auf einen Verzeichnisnamen gelangt man eine Ebene tiefer in das Verzeichnis hinein.
 3. Ein Tippen auf den Dateinamen öffnet die Detailansicht der Aufnahme.
 
 Die Sortierung in der Baumansicht wirkt sich nur auf die Videodateien aus. Die Verzeichnisse werden immer alphabetisch und aufsteigend sortiert.
@@ -53,16 +54,22 @@ Die Listenansicht zeigt alle Videodateien in einer einzigen Liste an. Sie ist be
 2. Ein Tippen auf den Dateinamen öffnet die Detailansicht der Aufnahme.
 
 
-#### Fußzeile
-Die Liste kann nach Aufnahmedatum oder alphabetisch nach dem Titel sortiert werden, auch in umgekehrter Reihenfolge und mit Berücksichtigung der Schreibweise. 
-Daneben existiert im Fußbereich noch eine zweite Seite mit einem Textfilter. 
+## Fußzeile
+Die Fußzeile besteht aus drei Seiten, die mit einem Wischen nach links bzw. rechts gewechselt werden können. 
+
+Die erste Seite dient zur Sortierung nach Aufnahmedatum oder alphabetisch nach dem Titel. 
+
+Auf der zweiten Seite kann die Suche mit einem Textfilter eingeschränkt werden. 
 
 ![](images/aufnahmen_footer2.jpg)
 
 Für die Berücksichtigung der Schreibweise (groß/klein) aktiviert man das Kästchen **aa**. 
 
-**Suche in Titel/Pfad:** Die Rückgabe vom VDR enthält den kompletten Pfad einer Aufnahme. **Suche in Titel** durchsucht nur den letzten Eintrag im Dateinamen, während bei **Suche in Pfad** sich die Suche über den kompletten Dateinamen erstreckt.
+**Suche in Titel/Pfad:** Die Rückgabe vom VDR enthält nur den kompletten Pfad einer Aufnahme. **Suche in Titel** durchsucht nur den letzten Eintrag im Dateinamen, während bei **Suche in Pfad** sich die Suche über den kompletten Dateinamen erstreckt.
 
+Über die dritte Seite lassen sich die angezeigten Aufnahmen auf einmal markieren, anstatt sie einzeln anzutippen.
+
+**Hinweis:** Alle hier getätigten Textfilterungen und Markierungen wirken sich auf beide Ansichten (Baum/Liste) aus. 
 
 ## Sonderseite *Liste*
 Wählt man eine oder mehrere Aufnahmen über das Kontrolkästchen aus, wird im Fußbereich **Liste** anklickbar. Darüber lassen sich mehrere Aufnahmen in einem Rutsch löschen.
