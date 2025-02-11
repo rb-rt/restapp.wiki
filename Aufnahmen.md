@@ -73,7 +73,7 @@ Für die Berücksichtigung der Schreibweise (groß/klein) aktiviert man das Käs
 **Hinweis:** Alle hier getätigten Textfilterungen und Markierungen wirken sich auf beide Ansichten (Baum/Liste) aus. 
 
 ## Sonderseite *Liste*
-Wählt man eine oder mehrere Aufnahmen über das Kontrolkästchen aus, wird im Fußbereich **Liste** anklickbar. Darüber lassen sich mehrere Aufnahmen in einem Rutsch löschen.
+Wählt man eine oder mehrere Aufnahmen über das Kontrollkästchen aus, wird im Fußbereich **Liste** anklickbar. Darüber lassen sich mehrere Aufnahmen in einem Rutsch löschen.
 
 ![](images/aufnahmen-delete.jpg)
 
